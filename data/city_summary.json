@@ -1,5 +1,5 @@
 {
-  "generated_date": "2026-11-27",
+  "generated_date": "2026-11-29",
   "city_summary": [
     {
       "city": "tokyo",
@@ -18,8 +18,9 @@
       "hitosara": 0,
       "pocket_concierge": 0,
       "tabelog": 546,
-      "english_menu": 0,
-      "english_menu_pct": 0.0,
+      "english_menu": 81,
+      "english_menu_pct": 14.5,
+      "english_menu_unrecorded": 0,
       "booking_window_documented": 32,
       "median_dinner_low_jpy": 15000,
       "median_lunch_low_jpy": 8000
@@ -41,8 +42,9 @@
       "hitosara": 191,
       "pocket_concierge": 0,
       "tabelog": 241,
-      "english_menu": 0,
-      "english_menu_pct": 0.0,
+      "english_menu": 23,
+      "english_menu_pct": 9.3,
+      "english_menu_unrecorded": 12,
       "booking_window_documented": 9,
       "median_dinner_low_jpy": 15000,
       "median_lunch_low_jpy": 8000
@@ -64,8 +66,9 @@
       "hitosara": 1,
       "pocket_concierge": 0,
       "tabelog": 244,
-      "english_menu": 0,
-      "english_menu_pct": 0.0,
+      "english_menu": 30,
+      "english_menu_pct": 11.6,
+      "english_menu_unrecorded": 0,
       "booking_window_documented": 14,
       "median_dinner_low_jpy": 15000,
       "median_lunch_low_jpy": 8000
@@ -87,8 +90,9 @@
       "hitosara": 0,
       "pocket_concierge": 0,
       "tabelog": 174,
-      "english_menu": 0,
-      "english_menu_pct": 0.0,
+      "english_menu": 1,
+      "english_menu_pct": 0.5,
+      "english_menu_unrecorded": 0,
       "booking_window_documented": 5,
       "median_dinner_low_jpy": 10000,
       "median_lunch_low_jpy": 4000
@@ -110,8 +114,9 @@
       "hitosara": 3,
       "pocket_concierge": 0,
       "tabelog": 78,
-      "english_menu": 0,
-      "english_menu_pct": 0.0,
+      "english_menu": 3,
+      "english_menu_pct": 3.8,
+      "english_menu_unrecorded": 75,
       "booking_window_documented": 5,
       "median_dinner_low_jpy": 10000,
       "median_lunch_low_jpy": 6000
@@ -133,8 +138,9 @@
       "hitosara": 195,
       "pocket_concierge": 0,
       "tabelog": 1283,
-      "english_menu": 0,
-      "english_menu_pct": 0.0,
+      "english_menu": 138,
+      "english_menu_pct": 10.4,
+      "english_menu_unrecorded": 87,
       "booking_window_documented": 65,
       "median_dinner_low_jpy": 15000,
       "median_lunch_low_jpy": 8000
@@ -147,8 +153,9 @@
       "online_bookable": 21,
       "online_bookable_pct": 95.5,
       "official_site": 20,
-      "english_menu": 0,
-      "english_menu_pct": 0.0,
+      "english_menu": 3,
+      "english_menu_pct": 13.6,
+      "english_menu_unrecorded": 0,
       "median_dinner_low_jpy": 50000,
       "median_lunch_low_jpy": 25000
     },
@@ -158,8 +165,9 @@
       "online_bookable": 60,
       "online_bookable_pct": 88.2,
       "official_site": 59,
-      "english_menu": 0,
-      "english_menu_pct": 0.0,
+      "english_menu": 10,
+      "english_menu_pct": 14.7,
+      "english_menu_unrecorded": 3,
       "median_dinner_low_jpy": 30000,
       "median_lunch_low_jpy": 15000
     },
@@ -169,8 +177,9 @@
       "online_bookable": 254,
       "online_bookable_pct": 83.6,
       "official_site": 207,
-      "english_menu": 0,
-      "english_menu_pct": 0.0,
+      "english_menu": 44,
+      "english_menu_pct": 14.5,
+      "english_menu_unrecorded": 17,
       "median_dinner_low_jpy": 20000,
       "median_lunch_low_jpy": 10000
     },
@@ -180,8 +189,9 @@
       "online_bookable": 96,
       "online_bookable_pct": 36.1,
       "official_site": 124,
-      "english_menu": 0,
-      "english_menu_pct": 0.0,
+      "english_menu": 17,
+      "english_menu_pct": 6.4,
+      "english_menu_unrecorded": 11,
       "median_dinner_low_jpy": 6000,
       "median_lunch_low_jpy": 2000
     },
@@ -191,8 +201,9 @@
       "online_bookable": 414,
       "online_bookable_pct": 61.7,
       "official_site": 369,
-      "english_menu": 0,
-      "english_menu_pct": 0.0,
+      "english_menu": 64,
+      "english_menu_pct": 9.5,
+      "english_menu_unrecorded": 56,
       "median_dinner_low_jpy": 15000,
       "median_lunch_low_jpy": 8000
     }

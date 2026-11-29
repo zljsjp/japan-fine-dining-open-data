@@ -2,25 +2,26 @@
 
 Aggregate, machine-readable statistics covering **1331 Michelin-recognized restaurants** across Tokyo, Osaka, Kyoto, Fukuoka, and Nara — maintained by **[Japan Fine Dining Index](https://finediningindex.com/)**.
 
-- **Last updated**: `2026-11-27` (auto-synced monthly)
+- **Last updated**: `2026-11-29` (auto-synced monthly)
 - **Primary site**: https://finediningindex.com/
 - **Japanese Data Column (note.com)**: https://note.com/kuishinbo777
-- **2026 Booking Access Field Audit (108 venues)**: https://finediningindex.com/en/reports/booking-access-2026/ ([CSV](https://finediningindex.com/reports/booking-access-2026.csv))
+- **2026 Booking Access Field Audit (108 venues; public page checks only, no bookings placed)**: https://finediningindex.com/en/reports/booking-access-2026/ ([CSV](https://finediningindex.com/reports/booking-access-2026.csv))
 - **License**: CC BY 4.0 (aggregate tables & charts)
 
 ## Key Findings at a Glance
 
-- **63.5% (845/1331)** have an identifiable online reservation platform (`TableCheck`, `OMAKASE`, `Pocket Concierge`, `Ikyu`, or `Hitosara`).
+- **63.5% (845/1331)** have a **recorded reservation-platform link** (`TableCheck`, `OMAKASE`, `Pocket Concierge`, `Ikyu`, or `Hitosara`) in the database (link presence, not live-tested bookability or seat availability).
+- **10.4% (138/1331)** are flagged as offering an English menu in the database (`87` venues have unrecorded status `NULL`).
 - **779** venues link to a verified official website.
 - **Median entry dinner budget** across all listed venues: **¥15,000**.
 
-![Online Booking Access by City](cards/booking_access_by_city.svg)
+![Recorded Booking-Platform Links by City](cards/booking_access_by_city.svg)
 
 ![Median Entry Dinner Budget by City](cards/dinner_budget_by_city.svg)
 
 ## City Summary
 
-| City | Restaurants | Stars (3★/2★/1★) | Online Bookable | TableCheck | OMAKASE | Ikyu | Median Dinner (JPY) |
+| City | Restaurants | Stars (3★/2★/1★) | Booking Platform Link | TableCheck | OMAKASE | Ikyu | Median Dinner (JPY) |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | Tokyo | 557 | 11/26/119 | 351 (63.0%) | 133 | 107 | 217 | ¥15,000 |
 | Osaka | 247 | 3/12/66 | 224 (90.7%) | 65 | 41 | 121 | ¥15,000 |
@@ -31,7 +32,7 @@ Aggregate, machine-readable statistics covering **1331 Michelin-recognized resta
 
 ## Breakdown by Michelin Distinction
 
-| Michelin Tier | Restaurants | Online Bookable | Official Site | Median Dinner (JPY) | Median Lunch (JPY) |
+| Michelin Tier | Restaurants | Booking Platform Link | Official Site | Median Dinner (JPY) | Median Lunch (JPY) |
 |---|---:|---:|---:|---:|---:|
 | Three Stars | 22 | 21 (95.5%) | 20 | ¥50,000 | ¥25,000 |
 | Two Stars | 68 | 60 (88.2%) | 59 | ¥30,000 | ¥15,000 |
@@ -42,9 +43,14 @@ Aggregate, machine-readable statistics covering **1331 Michelin-recognized resta
 ## Files in This Repository
 
 - `data/city_summary.csv` & `data/city_summary.json` — City-level counts, star tiers, booking platforms, and JPY medians.
-- `data/booking_access_by_tier.csv` — Online reservation availability and budget bands by Michelin tier.
+- `data/booking_access_by_tier.csv` — Recorded booking-platform link availability and budget bands by Michelin tier.
 - `data/cuisine_price_benchmarks.csv` — City × cuisine (≥5 venues) price & booking benchmarks.
 - `cards/*.svg` — Lightweight dark-gold SVG charts.
+
+## Metric Definitions
+
+- `online_bookable` / `online_bookable_pct`: Recorded reservation-platform URL presence in the database (`TableCheck`, `OMAKASE`, `Pocket Concierge`, `Ikyu`, or `Hitosara`), not live-tested reservation completion or seat availability.
+- `english_menu` / `english_menu_pct` / `english_menu_unrecorded`: Venues explicitly flagged as offering an English menu (`has_english_menu = 1`) vs. venues where the field is unrecorded (`NULL`).
 
 ## City Guides & Curated Rankings on Fine Dining Index
 
@@ -58,5 +64,5 @@ Aggregate, machine-readable statistics covering **1331 Michelin-recognized resta
 ## Citation
 
 ```markdown
-Japan Fine Dining Index (2026). *Japan Fine Dining Open Dataset* (updated 2026-11-27). https://github.com/zljsjp/japan-fine-dining-open-data · https://finediningindex.com/
+Japan Fine Dining Index (2026). *Japan Fine Dining Open Dataset* (updated 2026-11-29). https://github.com/zljsjp/japan-fine-dining-open-data · https://finediningindex.com/
 ```
